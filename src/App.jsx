@@ -8,15 +8,11 @@ function App() {
     { name: "Matheus Moreira Marcelino", isWinner: true },
     { name: "Matheus Moreira Marcelino", isWinner: false },
     { name: "Matheus Moreira Marcelino", isWinner: false },
-    { name: "Matheus Moreira Marcelino", isWinner: true },
-    { name: "Matheus Moreira Marcelino", isWinner: false },
-    { name: "Matheus Moreira Marcelino", isWinner: false },
-    { name: "Matheus Moreira Marcelino", isWinner: false },
   ]);
   const [awards, setAwards] = useState([]);
 
   return (
-    <div className="mx-auto max-w-6xl">
+    <div className="h-dvh bg-[url('/bg_img.png')] bg-cover bg-center bg-no-repeat">
       <Sorteio
         title={"Sorteio teste"}
         participants={participants}

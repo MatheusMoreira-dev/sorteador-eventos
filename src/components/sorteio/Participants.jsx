@@ -13,28 +13,19 @@ import { Button } from "../ui/button";
 
 export function ParticipantItem({ name, isWinner }) {
   return (
-    <Item
-      variant="outline"
-      className={
-        isWinner
-          ? "bg-yellow-300/5 rounded-full max-h-12"
-          : "rounded-full max-h-16"
-      }
-    >
+    <Item size="sm" className="rounded-full bg-background/60">
       {isWinner && (
         <ItemMedia variant="icon">
-          <FaTrophy className="text-yellow-500" />
+          <FaTrophy />
         </ItemMedia>
       )}
       <ItemContent>
-        <ItemTitle className={isWinner ? "text-yellow-700" : ""}>
-          {name}
-        </ItemTitle>
+        <ItemTitle>{name}</ItemTitle>
       </ItemContent>
 
       <ItemActions>
         {!isWinner && (
-          <Button variant="ghost">
+          <Button variant="ghost" size="sm">
             <HiMiniXMark className="text-destructive" />
           </Button>
         )}
@@ -45,7 +36,7 @@ export function ParticipantItem({ name, isWinner }) {
 
 export default function Participants({ list = [] }) {
   return (
-    <div className="overflow-y-auto grid lg:grid-cols-3 md:grid-cols-2 auto-rows-min gap-2 max-h-80 h-80">
+    <div className="overflow-y-auto scrollbar-thin grid lg:grid-cols-3 md:grid-cols-2 auto-rows-min gap-2">
       {list.map((v) => (
         <ParticipantItem {...v} />
       ))}
