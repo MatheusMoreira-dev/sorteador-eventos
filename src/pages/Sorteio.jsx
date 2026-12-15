@@ -1,24 +1,24 @@
 import Participants from "@/components/sorteio/Participants";
-import Awards from "@/components/sorteio/Awards";
+import Winners from "@/components/sorteio/Winners";
 import { Button } from "@/components/ui/button";
 
 export default function Sorteio({ title, participants = [], awards = [] }) {
   return (
-    <main className="size-full max-w-6xl mx-auto flex flex-col gap-2 px-6 py-12">
-      <div class="w-full aspect-[3/1] md:aspect-[5/1] overflow-hidden shadow-2xl">
-        <img
-          src="/img_cover.webp"
-          alt="Cabeçalho"
-          class="w-full h-full object-cover object-[50%_50%] rounded-lg"
-        />
-      </div>
+    <main className="size-full max-w-6xl mx-auto flex flex-col gap-6 px-6 py-12">
+      <Button variant="icon"></Button>
 
-      <div className="flex flex-col gap-4 rounded-lg h-screen max-h-128 shadow-2xl border p-6 bg-background/50">
-        <Button className="w-32 mx-auto">Sortear</Button>
+      <div className="flex flex-col gap-4 rounded-lg h-screen max-h-128 shadow-lg border border-white/20 p-6 backdrop-blur-sm bg-white/10">
+        <h1 className="font-bold text-5xl text-white text-center">{title}</h1>
+        <Button size="lg" className="w-32 mx-auto">
+          Sortear
+        </Button>
+
         <Participants list={participants} />
       </div>
 
-      <Awards list={awards} />
+      <div className="flex rounded-lg shadow-lg border border-white/20 p-6 backdrop-blur-sm bg-white/10">
+        <Winners list={awards} />
+      </div>
     </main>
   );
 }

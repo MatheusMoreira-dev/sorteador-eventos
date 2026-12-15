@@ -7,28 +7,20 @@ import {
   ItemMedia,
 } from "../ui/item";
 
-import { FaTrophy } from "react-icons/fa";
 import { HiMiniXMark } from "react-icons/hi2";
 import { Button } from "../ui/button";
 
-export function ParticipantItem({ name, isWinner }) {
+export function ParticipantItem({ name }) {
   return (
-    <Item size="sm" className="rounded-full bg-background/60">
-      {isWinner && (
-        <ItemMedia variant="icon">
-          <FaTrophy />
-        </ItemMedia>
-      )}
+    <Item size="sm" className="rounded-full bg-white/60">
       <ItemContent>
         <ItemTitle>{name}</ItemTitle>
       </ItemContent>
 
       <ItemActions>
-        {!isWinner && (
-          <Button variant="ghost" size="sm">
-            <HiMiniXMark className="text-destructive" />
-          </Button>
-        )}
+        <Button variant="icon" size="xs">
+          <HiMiniXMark className="text-destructive" />
+        </Button>
       </ItemActions>
     </Item>
   );
