@@ -5,7 +5,9 @@ import { Button } from "@/components/ui/button";
 export default function Sorteio({ title, participants = [], winners = [] }) {
   return (
     <main className="h-full max-w-6xl mx-auto flex flex-col gap-6 px-6 py-8 min-h-0">
-      <h1 className="font-bold text-5xl text-white text-center">{title}</h1>
+      <h1 className="font-bold text-5xl text-white text-center text-shadow-xs text-shadow-black/40">
+        {title}
+      </h1>
 
       <Button size="lg" className="w-32 mx-auto shrink-0">
         Sortear
