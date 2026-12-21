@@ -14,7 +14,6 @@ export function ParticipantsProvider({ children }) {
     setParticipants(
       names.map((name) => ({
         name,
-        isWinner: false,
       })),
     );
   }
@@ -33,7 +32,6 @@ export function ParticipantsProvider({ children }) {
     setParticipants(
       names.map((name) => ({
         name,
-        isWinner: false,
       })),
     );
 

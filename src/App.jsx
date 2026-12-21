@@ -16,6 +16,7 @@ import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import { useState } from "react";
+import SnowEffect from "@/components/SnowEffect";
 
 function AppContent() {
   const { participants, winners, saveSettings } = useParticipants();
@@ -28,6 +29,8 @@ function AppContent() {
 
   return (
     <div className="h-dvh overflow-hidden bg-[url('/bg_img.png')] bg-cover bg-center bg-no-repeat">
+      <SnowEffect />
+
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogTrigger className="absolute top-6 right-6">
           <FaGear className="text-black/80" />
@@ -56,7 +59,7 @@ function AppContent() {
         </DialogContent>
       </Dialog>
 
-      <Sorteio title="Prêmio" participants={participants} winners={winners} />
+      <Sorteio title="Sorteio" participants={participants} winners={winners} />
     </div>
   );
 }
