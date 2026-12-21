@@ -17,7 +17,7 @@ export function WinnerItem({ name, award }) {
 
       <ItemContent>
         <ItemTitle>{name}</ItemTitle>
-        <ItemDescription>{award.name}</ItemDescription>
+        <ItemDescription>{award?.name}</ItemDescription>
       </ItemContent>
     </Item>
   );

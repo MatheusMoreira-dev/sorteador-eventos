@@ -1,14 +1,4 @@
-import {
-  Item,
-  ItemContent,
-  ItemHeader,
-  ItemActions,
-  ItemTitle,
-  ItemMedia,
-} from "../ui/item";
-
-import { HiMiniXMark } from "react-icons/hi2";
-import { Button } from "../ui/button";
+import { Item, ItemContent, ItemTitle } from "../ui/item";
 
 export function ParticipantItem({ name }) {
   return (
@@ -16,12 +6,6 @@ export function ParticipantItem({ name }) {
       <ItemContent>
         <ItemTitle>{name}</ItemTitle>
       </ItemContent>
-
-      <ItemActions>
-        <Button variant="icon" size="xs">
-          <HiMiniXMark className="text-destructive" />
-        </Button>
-      </ItemActions>
     </Item>
   );
 }
