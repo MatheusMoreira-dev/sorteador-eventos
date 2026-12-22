@@ -116,7 +116,7 @@ export default function Sorteio({ title }) {
       {/* Modal com o resultado */}
       <Dialog open={showResult} onOpenChange={setShowResult}>
         <DialogContent
-          className="z-[70] sm:max-w-lg text-center"
+          className="z-[70] sm:max-w-xl text-center"
           onEscapeKeyDown={(event) => event.preventDefault()}
           onInteractOutside={(event) => event.preventDefault()}
         >
@@ -139,7 +139,7 @@ export default function Sorteio({ title }) {
               </span>
 
               {pendingDraw?.award?.name && (
-                <p className="text-md font-semibold">
+                <p className="text-3xl font-semibold">
                   {pendingDraw?.award?.name}
                 </p>
               )}
